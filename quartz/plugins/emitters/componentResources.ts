@@ -254,6 +254,11 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   }
 
   if (cfg.enableSPA) {
+    // Prevent the browser from restoring a prior scroll offset on full page loads
+    // (paste-URL / hard reload). SPA navigations already call scrollTo(0) themselves.
+    componentResources.beforeDOMLoaded.push(`
+      history.scrollRestoration = "manual"
+    `)
     componentResources.afterDOMLoaded.push(spaRouterScript)
   } else {
     componentResources.afterDOMLoaded.push(`

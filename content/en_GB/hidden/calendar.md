@@ -15,7 +15,7 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
   document.addEventListener('nav', () => {
     var calendarEl = document.getElementById('calendar');
     if (!calendarEl) return;
-    
+
     var calendar = new FullCalendar.Calendar(calendarEl, {
         initialView: 'dayGridMonth',
         headerToolbar: {
@@ -30,7 +30,7 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
                 title: 'Hacktoberfest (HF) 2026',
                 start: '2026-10-01',
                 end: '2026-11-01',
-                color: '#598d82',
+                color: '#f5b726',
                 // url: '/code/hacktoberfest'
             },
             {
@@ -100,7 +100,7 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
                 title: 'MLH Solana Hackathon',
                 start: '2026-11-06',
                 end: '2026-11-09',
-                color: '#22d254' 
+                color: '#22d254'
             },
             // DECEMBER 2026
             {
@@ -114,6 +114,13 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
                 start: '2026-12-04',
                 end: '2026-12-11',
                 color: '#b37d00'
+            },
+            // JANUARY 2027
+            {
+                title: 'Global Hack Week: Beginners Week',
+                start: '2027-01-08',
+                end: '2027-01-15',
+                color: '#c2b039',
             },
             // FEBRUARY 2027
             {

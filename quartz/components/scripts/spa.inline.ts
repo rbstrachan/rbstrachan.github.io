@@ -188,6 +188,11 @@ function createRouter() {
 }
 
 createRouter()
+// Cold boot: full page loads do not go through _navigate's scrollTo(0).
+// Pin to top unless the URL has a hash (hash targets handled below / by the browser).
+if (!window.location.hash) {
+  window.scrollTo({ top: 0 })
+}
 notifyNav(getFullSlug(window))
 
 if (!customElements.get("route-announcer")) {

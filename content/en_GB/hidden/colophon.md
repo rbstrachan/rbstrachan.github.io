@@ -1,7 +1,7 @@
 ---
 tags: meta
 ---
-This website is authored in [Obsidian](https://obsidian.md), converted into a static single-page application using [Quartz](https://quartz.jzhao.xyz/), routed through [Cloudflare](https://www.cloudflare.com/) and published via [GitHub Pages](https://docs.github.com/pages).
+This website is authored in [Obsidian](https://obsidian.md), converted into a static single-page application using [Quartz](https://quartz.jzhao.xyz/), routed through [Cloudflare](https://www.cloudflare.com/) and published via [GitHub Pages](https://docs.github.com/pages). The cost to maintain and publish this website, apart from my time, is zero.
 ## Interactive Backgrounds
 The site features a series of interactive background animations[^custom], including [[keys|bouncing keys]], [[voronoi|Voronoi tessellation]], [[boids|boids flocking]] and a [[slime|Physarum slime simulation]][^intense]. Users may jump from one animation to another in the order listed above using the dedicated button located in the bottom right corner of the screen.<!-- If the interactive backgrounds are distracting or cause discomfort, they can be completely disabled by [...]. -->
 ## Typography and Fonts

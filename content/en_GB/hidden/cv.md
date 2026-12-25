@@ -100,7 +100,7 @@ by research and doctoral students across Canada.<!-- - Realised with Electron (T
 - Optimised application performance, achieving a 15% reduction in startup time.
 
 ## Certifications & Training
-[[fppes|Pedagogical Training for Higher Education]] <span style="float: right">Expected November 2026</span>\
+[[fppes|Pedagogical Training for Higher Education]] <span style="float: right">Expected February 2027</span>\
 Observatoire Pédagogique en Enseignement Supérieur at UQTR
 - Completing a highly selective, intensive professional development program on higher-education learning and teaching methodology under
 the direction of [Prof. Dr. François Guillemette](https://www.uqtr.ca/Francois.Guillemette).
@@ -111,8 +111,27 @@ The TEFL Academy
 [[tefl|Teaching English as a Foreign Language]] (TEFL) Qualifi Level 5<span style="float: right">July 2026</span>\
 The TEFL Academy
 
-## Professional Development Seminars
+%%## Professional Development Seminars%%
+<!-- ## Seminars & Workshops
+**Live Workshop Presenter**<span style="float: right">2027</span>\
+Renegade Bindery "Binderary"<span style="float: right">Online</span>
+- Prepared and delivered "A Practical Introduction to Typst for Typesetting," an interactive workshop introducing modern markup-based typesetting for custom book creation.
+- Demonstrated document layout, page geometry and dynamic template design workflows tailored for digital publication and physical bookbinding.
+
 **Technical Workshop Assistant**<span style="float: right">2023</span>\
+Université du Québec à Trois-Rivières<span style="float: right">Québec, Canada</span>
+- Co-delivered a two-day bilingual training seminar focused on the NVivo qualitative data analysis software and its methodologies and workflows.
+- Executed live on-screen software demonstrations to guide participants through complex interface navigation and data coding procedures in real time.
+- Provided individual troubleshooting and technical support, assisting attendees with project setup, file organisation and interface configuration. -->
+
+## Seminars & Workshops
+**A Practical Introduction to Typst for Typesetting**<span style="float: right">2027</span>\
+Renegade Bindery "Binderary"<span style="float: right">Online</span>
+- Prepared and presented an interactive workshop introducing modern markup-based typesetting for custom book creation.
+- Demonstrated document layout, page geometry and dynamic template design workflows tailored for digital publication and physical bookbinding.
+
+%%**Formation en analyse qualitative assistée du logiciel NVivo**<span style="float: right">2023</span>\%%
+**Initiation à l'utilisation du logiciel QSR NVivo**<span style="float: right">2023</span>\
 Université du Québec à Trois-Rivières<span style="float: right">Québec, Canada</span>
 - Co-delivered a two-day bilingual training seminar focused on the NVivo qualitative data analysis software and its methodologies and workflows.
 - Executed live on-screen software demonstrations to guide participants through complex interface navigation and data coding procedures in real time.
