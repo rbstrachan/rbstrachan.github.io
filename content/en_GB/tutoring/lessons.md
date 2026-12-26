@@ -3,7 +3,9 @@ title: English and French language lessons
 aliases:
   - English and French language lessons
 ---
-As a native British English speaker with an international background, I have lived and worked in 🇬🇧&nbsp;**the UK**, 🇨🇦&nbsp;**Canada** and 🇯🇵&nbsp;**Japan**, giving me a unique perspective on (and first-hand experience with) the linguistic and cultural hurdles language students face. I hold a **Qualifi-accredited [[tefl|Level 5 Diploma in Teaching English as a Foreign Language]]**<!-- and a [[fppes|Practical Training in Higher Education Pedagogy]] certificate from [OPES]()-->. I speak both **English** and **French** fluently.
+As a native British English speaker with an international background, I have lived and worked in 🇬🇧&nbsp;**the UK**, 🇨🇦&nbsp;**Canada** and 🇯🇵&nbsp;**Japan**, giving me a unique perspective on (and first-hand experience with) the linguistic and cultural hurdles language students face.
+
+I hold a **Qualifi-accredited [[tefl|Level 5 Diploma in Teaching English as a Foreign Language]]** and a [[fppes|Practical Training in Higher Education Pedagogy]] certificate from [OPES](https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=4354). I speak both **English** and **French** fluently.
 
 <!-- PROMOTIONAL COPY
 These lessons are designed to motivate, inspire and support you through your language learning journey, lower cognitive debt by fixing bad habits and preventing mistakes as they happen and [...].
@@ -12,8 +14,8 @@ Personalised, guided learning for students that want to see genuine, applicable 
 Targeted lessons designed to build confidence in real-world scenarios. Focusing on everyday communication, travel preparation and the nuances of daily life, these lessons bridge the gap between textbook knowledge and the way people actually speak.
 -->
 
-With a library of **over 1,400 lessons** across both languages, I have spaces available for 1-on-1 and group lessons at **all levels <nobr><span class="small-caps">(A0–C2)</span></nobr>**[^A0] in both English and French.
-<!-- Limited spaces are also available for Business English and Business French classes. -->
+With a library of **over 1,400 lessons** across both languages, I have spaces available for 1-on-1 and group lessons at **all levels <nobr><span class="small-caps">(A0–C2)</span></nobr>**[^A0] in both English and French. Limited spaces are also available for Business English and Business French classes.
+
 <!--
 ADD SECTION DETAILING SERVICES I CAN OFFER SUCH AS:
 - custom teaching and learning materials, notes, exercices by a professionally trained language teacher
@@ -77,120 +79,123 @@ I can help you:
 -->
 ***
 ## Pricing
-I am committed to helping you achieve natural and lasting fluency. Following your trial lesson, you can choose from several flexible booking options designed to align with your schedule and specific goals.
+I am committed to helping you achieve natural and lasting fluency. Following your trial lesson, you can choose from flexible booking options designed to align with your schedule and specific goals.
 
-The prices listed below are for a typical one-hour lesson. Individual sessions can be adapted from 30 to 90 minutes to accommodate your specific needs.
+The prices listed below are for a standard one-hour lesson. Individual sessions can be adapted from 30 to 90 minutes to accommodate your specific needs.
 
 A discount of **5% per student** (up to 6 students) applies to any lesson where multiple students book together[^group].
 
 > [!info]- Choose the right path for your goals
 > - **Single lessons** are best suited for students with **irregular or unpredictable schedules** and may be booked **no less than 24 hours in advance**.
-> - **Lessons blocks** are the most popular choice and are designed for **students with specific goals** (such as consistent growth or exam preparation) who wish to commit to a schedule. Lesson blocks offer a significant discount over the price of a single lesson.[^block]
+> - **Lesson blocks** are the most popular choice and are designed for **students with specific goals** (such as consistent growth or exam preparation) who wish to commit to a regular schedule. Lesson blocks offer a discount over single-lesson pricing.[^block]
 
 ### Standard
-For natural day-to-day conversation, social interaction and practical language skills for travel and daily life through comprehensive practice of speaking, listening and grammar fundamentals.\
-*Business lessons are coming soon! Please [get in touch](mailto:tutoring@reiwa.ca) if you'd like to discuss taking a business class.*
-<span style="margin-bottom:-10px"></span>
-> [!tip] Early bird offer for the next 10 students!
-> To mark the launch of my language tutoring, I'm offering a **25% early bird discount** to the **next 10 students** that book one or more lessons.[^early] Book **your first lesson** today!
-> |  | Standard<span style="opacity: 0%">000000.0</span> | Early Bird |
-> | :--- | ---: | :--- |
-> | **Trial Lesson**  | <span style="color: grey">Free<span style="opacity: 0%">/hr (£252)</span>　→</span> | Free |
-> | **Single Lesson** | <span style="color: grey">~~£24~~<span style="opacity: 0%">/hr (£252)</span>　 →</span> | **£18** |
-> | **12-Hour Block** | <span style="color: grey">~~£21/hr (£252)~~　 →</span> | **£15.75/hr (£189)** |
-> | **24-Hour Block** | <span style="color: grey">~~£20/hr (£480)~~　 →</span> | **£15.00/hr (£360)** |
-> | **36-Hour Block** | <span style="color: grey">~~£19/hr (£684)~~　 →</span> | **£14.25/hr (£513)** |
+For natural day-to-day conversation, social interaction and practical language skills for travel and daily life through comprehensive practice of speaking, listening and grammar fundamentals.
+
+> [!tip] New student welcome offer
+> First-time standard students receive **15% off** their first single lesson or lesson block when booked within **14 days** of their trial lesson.[^welcome] Book **your first lesson** today!
+> |  | Standard<span style="opacity: 0%">000000.0</span> | First-Time Student |
+> | :--- | :--- | :--- |
+> | **Trial Lesson** | Free | Free |
+> | **Single Lesson** | **£32** | **£27.20** |
+> | **5-Hour Block** | **£30/hr** (£150) | **£25.50/hr** (£127.50) |
+> | **10-Hour Block** | **£29/hr** (£290) | **£24.65/hr** (£246.50) |
+> | **20-Hour Block** | **£28/hr** (£560) | **£23.80/hr** (£476.00) |
 > &zwj;
-> <div style='display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 18px;'><div id="book-standard-lesson-button"></div><span> or </span><button class="cal-embed-button" type="button" data-tally-open="zx8Kb8" data-tally-layout="modal" data-tally-width="1000">Inquire about a Block of Standard Lessons    →</button></div>
+> <div style='display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 18px;'><div id="book-standard-lesson-button"></div><span> or </span><button class="cal-embed-button" type="button" data-tally-open="zx8Kb8" data-tally-layout="modal" data-tally-width="1000">Inquire about a Block of Standard Lessons &nbsp; →</button></div>
 
-<!--
-| Lessons (Duration) | | Price Per Hour (Total)[^prices] |
-| :--- | ---: | :--- |
-| **Trial** (45 mins) | | Free |
-| **Single Lesson**<br>(1 hour) | <nobr>**North America**</nobr><br>**Europe**<br>**Asia** | \$32 ・ C\$44<br>£24 ・ €27<br>¥5,000 ・ ₩47,000 |
-| **Block of 12 Hours**<br><nobr>(1–3 months)</nobr> | <nobr>**North America**</nobr><br>**Europe**<br>**Asia** | \$29 (\$348) ・ C\$39 (\$468)<br>£21 (£252) ・ €24 (€288)<br>¥4,500 (¥54,000) ・ ₩42,000 (₩504,000) |
-| **Block of 36 Hours**<br><nobr>(3–9 months)</nobr> | <nobr>**North America**</nobr><br>**Europe**<br>**Asia** | \$25 (\$900) ・ C\$35 (\$1,260)<br>£19 (£684) ・ €22 (€792)<br>¥4,000 (¥144,000) ・ ₩37,000 (₩1,332,000) |
--->
+### Business
+Advanced professional communication tailored to your career—including corporate etiquette, interview preparation, presentations and industry-specific terminology.
 
-<!--### Business
-Advanced professional communication such as corporate etiquette, interview preparation and industry-specific terminology.
+#### Business English
+> [!success] Take your Business English to the next level
+> Conducted with tailored industry resources and targeted feedback on professional writing, presentations and executive communication.
+> |  | Individual | Corporate |
+> | :--- | :--- | :--- |
+> | **Initial Consultation** | Free | Free |
+> | **Single Lesson** | **£52** | — |
+> | **5-Hour Block** | **£49/hr** (£245) | **£75/hr** (£375) |
+> | **10-Hour Block** | **£46/hr** (£460) | **£70/hr** (£700) |
+> | **20-Hour Block** | **£44/hr** (£880) | **£65/hr** (£1,300) |
+> | **Small Group Training (2–6 staff)** | — | **From £95/hr** |
+> | **Half-Day Workshop (4 hours, up to 8 staff)** | — | **From £420** |
+> | **Full-Day Workshop (8 hours, up to 8 staff)** | — | **From £750** |
+> &zwj;
+<!-- > <div style='display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 18px;'><div id="book-business-english-lesson-button"></div><span> or </span><button class="cal-embed-button" type="button" data-tally-open="zx8Kb8" data-tally-layout="modal" data-tally-width="1000">Inquire about a Block of Business English Lessons    →</button></div> -->
 
-%% emphasize:
-provide bespoke industry-specific resources.
-business students often need more flexible rescheduling or on-call support for an upcoming meeting.%%
+#### Business French
+To ensure you receive the highest level of linguistic nuance and cultural insight, Business French lessons are led by our dedicated native French specialist.
 
-> [!todo]- Taking French lessons? Meet your Business French tutor...
-> To ensure you receive the highest level of linguistic nuance and cultural insight, Business French lessons are conducted by my colleague, **[Chantal Pioch]()**. LINK TO CV? RESEARCH GATE?
+Having lived and worked across France, Canada and Japan, our lead Business French coach holds a PhD in Social Communication and specialises in corporate Francophone etiquette, cross-cultural negotiation, and executive communication, including client meetings, presentations, career transitions, CV writing, and interview preparation.
+
+With an extensive background as a university professor and senior academic researcher, they equip professionals with deep international insight and practical communication strategies acquired across three continents.
+
+
+<!-- > To ensure you receive the highest level of linguistic nuance and cultural insight, Business French lessons are conducted by our native French tutor, [Chantal Pioch](#).
 >
-> A native French speaker, Chantal has lived in France, Canada and Japan; has a PhD in Social Communication and specialises in corporate Francophone etiquette and professional communication^[repeated word]. With a background as a professor and senior researcher at [...] and [...] universities, Chantal's tutoring provides business students with deep international academic knowledge and years of professional experience acquired across multiple continents and cultures.
-> %%designed university curricula and conducted published academic research%%
-> This partnership allows us to offer specialised coaching in high-level rhetoric, formal correspondence and advanced corporate communication that goes far beyond standard language instruction.
+> A native French speaker who has lived in France, Canada and Japan; Chantal holds a PhD in Social Communication and specialises in corporate Francophone etiquette and executive communication.
 >
-> Got any questions for Chantal? Feel free to [send her an email](mailto:tutoring@reiwa.ca).
-%%
-the below figures should be changed to reflect scales depending on topic
-English: £47.50 is market average (£35–60) for business lessons with professionally accredited tutors
-French: £55–£75 is suitable for standard Business French lessons (private and B2C), £80–£130 for executive, diplomat, or high-net-worth professionals.  
-by having a range, a price increase later is not required (delete after price increase table?)
-%%
-| Lessons (Duration) | | Price Per Lesson (Total) |
-| :--- | ---: | :--- |
-| **Initial Consultation** (45 mins) | | Free |
-| **Single Lesson**<br>(1 hour) | **North America**<br>**Europe**<br>**Asia** | US&zwj;D\$64 ・ CA&zwj;D\$89<br>£48 ・ €55<br>¥10,200 ・ ₩95,000 |
-| **Block of 12 Hours**<br><nobr>(1–3 months)</nobr> | **North America**<br>**Europe**<br>**Asia** | US&zwj;D\$54 (\$648) ・ CA&zwj;D\$74 (\$888)<br>£40 (£480) ・ €46 (€552)<br>¥8,500 (¥102,000) ・ ₩79,500 (₩954,000) |
+> With a background as a university professor and senior researcher at [...], Chantal's tutoring provides business students with deep international academic knowledge and years of professional experience acquired across multiple continents and cultures. -->
+> [!success] Get PhD-level executive Business French coaching
+> Have any questions about your Business French training or corporate packages?\
+> Feel free to [send us an email](mailto:tutoring@reiwa.ca).
+> |  | Individual | Corporate |
+> | :--- | :--- | :--- |
+> | **Initial Consultation** | **£39**[^consultation] | Free |
+> | **Single Lesson** | **£78** | — |
+> | **5-Hour Block** | **£72/hr** (£360) | **£110/hr** (£550) |
+> | **10-Hour Block** | **£68/hr** (£680) | **£100/hr** (£1,000) |
+> | **Small Group Workshop (2–6 staff)** | — | **From £150/hr** |
+> | **Half-Day Workshop (4 hours, up to 8 staff)** | — | **From £650** |
+> | **Full-Day Workshop (8 hours, up to 8 staff)** | — | **From £1,150** |
+> &zwj;
+<!-- > <div style='display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 18px;'><div id="book-business-french-lesson-button"></div><span> or </span><button class="cal-embed-button" type="button" data-tally-open="zx8Kb8" data-tally-layout="modal" data-tally-width="1000">Inquire about a Block of Business French Lessons    →</button></div> -->
+>
+<!-- > Have any questions about your Business French lessons? Feel free to [send Chantal an email](mailto:tutoring@reiwa.ca). -->
 
-%%AFTER PRICE INCREASE — CHECK CURRENCY CONVERSIONS AND BLOCK PRICE CALCULATIONS%%
-| Lessons (Duration) | | Price Per Lesson (Total) |
-| :--- | ---: | :--- |
-| **Initial Consultation** (45 mins) | | Free |
-| **Single Lesson**<br>(1 hour) | **North America**<br>**Europe**<br>**Asia** | US&zwj;D\$77 ・ CA&zwj;D\$107<br>£58 ・ €66<br>¥12,200 ・ ₩116,000 |
-| **Block of 12 Hours**<br><nobr>(1–3 months)</nobr> | **North America**<br>**Europe**<br>**Asia** | US&zwj;D\$64 (\$768) ・ CA&zwj;D\$89 (\$1,068)<br>£48 (£576) ・ €55 (€660)<br>¥10,200 (¥122,400) ・ ₩96,000 (₩1,152,000) | -->
+[^consultation]: The individual Business French initial consultation fee is credited in full towards a 5-hour or 10-hour Business French lesson block booked and paid within 14 days of the consultation. One credit applies per student per block. Credit is non-transferable and non-refundable (except where required by law), has no cash value and cannot be combined with referral, group or other promotional discounts.
 
 ## Payment
 To ensure transfers are quick and easy, several payment methods are available.\
-Payment can be made in any currency.\
+Payment can be made in any currency.[^prices]\
 *We can discuss which method works best for your location and currency during your trial lesson.*
 
 | Payment&nbsp;method | |
 | ---: | --- |
-| **Direct Transfer**<br>(Recommended)<br><br><br><br><br>&zwj; | Direct payment via **Wise**, **Revolut**, **Bank Transfer** or **IB&zwj;AN**.<br>Available for payments from the UK, the EU, the US, Canada and Japan.<br>**Pay by direct transfer and receive exclusive perks!**<br>→  Lock in the Early Bird rate for six months after discounted pricing ends<br>→  Earn a 5% credit[^credit] applied towards your next block purchase<br>→  Priority rescheduling at any time without penalty<br>→  Extended block expiry date of 18 months from date of purchase<!--<br>INSERT WISE REVOLUT AND BANK LOGOS HERE--> |
+| **Direct Transfer**<br>&zwj; | Direct payment via **Wise**, **Revolut**, **Bank Transfer** or **IB&zwj;AN**.<br>Available for payments from the UK, the EU, the US, Canada and Japan.<!--<br>**Pay by direct transfer and receive exclusive perks!**INSERT WISE REVOLUT AND BANK LOGOS HERE--> |
 | **Stripe**<br>&zwj; | For secure payments from a **bank account**, **bank card**<!--[^card]--> or **digital wallet**<!--[^wallet] or PayPal--> anywhere in the world.<br><!-- INSERT LOGOS HERE FOR VISA, MC, AMEX, GOOGLE PAY, APPLE PAY, ETC.--> |
 | <nobr>**Buy Now Pay Later**</nobr><br>&zwj; | Pay in instalments or defer payment for 30 days with **Klarna**, **Afterpay** or **Affirm**. **BN&zwj;PL services are debt — use responsibly.**<!-- <br>INSERT LOGOS HERE FOR KLARNA AFTERPAY AFFIRM --> |
-<!-- | **Konbini**<br>&nbsp; | In Japan? Pay with ease at a local **7-11**, **Family Mart** or **Lawson** konbini.<br>LOGOS HERE | -->
+
 *PayPal transfers, mobile carrier billing and prepaid vouchers are not currently supported.*
 
 > [!warning]- Responsible Use of Buy Now Pay Later (BNPL) Services such as Klarna, et al.
-> For the larger lesson blocks (36-Hour Standard or 12-Hour Business), **Klarna**, et al. are available as a checkout option via Stripe. This allows you to either (a) spread the cost over three or four interest-free instalments; or (b) defer payment for 30 days.
+> For larger lesson blocks (20-Hour Blocks), **Klarna** and similar BNPL options are available at checkout via Stripe. This allows you to either (a) spread the cost over three or four interest-free instalments; or (b) defer payment for 30 days.
 >
-> While I want to make language coaching as accessible as possible, please remember that the use of Klarna and related BNPL schemes is a form of credit. Students are encouraged to use this option responsibly. You should know that BNPL is debt. Even when interest-free, BNPL is a financial commitment that can become very expensive very quickly if it is not paid on time and in full. **Only select this option if you are certain you have the funds to meet the scheduled payments in full and on time, every time.**
+> While I want to make language coaching as accessible as possible, please remember that BNPL is a form of credit and debt. Even when interest-free, missed payments can incur late fees and affect your credit profile. **Only select this option if you are certain you have the funds to meet the scheduled payments in full and on time.**
 >
-> Your progress is my priority and that includes your financial peace of mind. Please consider your overall budget before committing to a long-term payment plan. If you'd like to book a large block of lessons but don't think you have the funds immediately, please [get in touch](mailto:tutoring@reiwa.ca) and I'll work with you to find a better plan.
+> If you'd like to book a block of lessons but prefer a different payment schedule, please [get in touch](mailto:tutoring@reiwa.ca) and we can find an arrangement that works for you.
 
 ## Referral
-Learning a language is always better together. If you enjoy our sessions, consider introducing a friend, family member or colleague to our services. Gift a friend £25, get £25 back!
+Learning a language is always better together. If you enjoy our sessions, consider introducing a friend, family member or colleague. Gift a friend **£25**, and get **£25** back!
 
 > [!tip] How it works...
 >
-> Referring a friend couldn't be easier. Simply ask them to mention your name, email address or student number when booking a free trial lesson or inquiring about a block of lessons.
+> Ask your friend to mention your name, email address or student number when booking a free trial lesson or inquiring about a block of lessons.
 >
-> Your friend will receive a **£25 discount**[^referral-discount] automatically applied to their initial block invoice. You will receive a **£25 credit**, or an equally valued reward of your choosing[^referral-rewards], added automatically to your account[^referral-credit].
+> Your friend will receive a **£25 discount**[^referral-discount] automatically applied to their initial block invoice. Once they get started, you will receive a **£25 credit**, or an equally valued reward of your choosing[^referral-rewards], added automatically to your account[^referral-credit].
 >
 > There is no limit to how many people you can refer!
 
-[^referral-discount]: Available, generated and applicable only on the purchase of blocks of lessons. Referral discounts cannot be combined with discounted rates. If a discounted price promotion is active, the referred friend will receive the promotional rate on their first block purchase and the £25 referral discount will be automatically added to their account to be applied toward their second block purchase.
-[^referral-credit]: Referral rewards will be issued to your account once (a) your referred friend completes 25% of their total purchased block hours; and (b) more than 14 days have passed since their purchase. If the referred friend requests a refund within 14 days or otherwise does not complete 25% of their purchased hours, no rewards will be given. Referral credits are non-transferable, cannot be redeemed for cash and remain valid for 12 months from the date of issue.
-[^referral-rewards]: Choose from a credit towards future block purchases, a free 1-hour lesson, a gift card or another non-cash reward of equal value. Subject to availability.
+[^referral-discount]: Applicable only to lesson block purchases. Referral discounts cannot be combined with the First-Time Student discount or group discounts. If a referred friend uses the First-Time Student discount on their first purchase, the £25 referral discount will be saved on their account and automatically applied toward their next block purchase.
+[^referral-credit]: Referral rewards will be issued to your account once (a) your referred friend completes at least one lesson of their purchased block; and (b) more than 14 days have passed since their purchase. If the referred friend requests a refund or chargeback within 14 days or does not complete at least one lesson, no reward will be issued. Referral credits are non-transferable, cannot be redeemed for cash and remain valid for 6 months from the date of issue.
+[^referral-rewards]: Choose from a credit towards future block purchases, a credit towards a future standard lesson, a gift card or another non-cash reward of equal value. Subject to availability.
 
 ***
 <span style="opacity:75%">Please make sure you have read, understood and agreed to the required [[legal|legal agreements]] before booking a lesson.</span>
 
-<!-- [^card]: Includes international debit and credit cards from American Express, Cartes Bancaires, China UnionPay, Diners Club, Discover, eftpos Australia, Interac, JCB, Mastercard, Visa.
-[^wallet]: Includes Alipay, Amazon Pay, Apple Pay, Cash App Pay, Google Pay, GrabPay, Kakao Pay, Link, Naver Pay, PayCo, PayPal, PayPay, Revolut Pay, Samsung Pay, satispay, WeChat Pay. -->
-
 [^A0]: While the official [CEFR scale](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) begins at <span class="small-caps">A1</span>, I use <span class="small-caps">A0</span> to denote 'absolute beginners' — students with zero prior instruction or exposure to the language.
-[^early]: Early bird offer will be automatically applied at checkout or on invoice. This offer is limited to the **first 10 students** and expires on **October 31st, 2026** if spots remain. Once claimed, this rate will apply to all bookings made within that student's **first 3 months of study**.
-[^prices]: Prices are based in **GBP (£)**. All **other currencies displayed are for informational purposes only** and may differ slightly at checkout due to actual currency exchange rates at the time of purchase. All prices shown are rounded to the nearest quarter.
-[^block]: A maximum reduction of over 40% in the hourly rate is achievable (£24/h -> £14.25/h) when a 36 hour block is purchased during the Early Bird discount.  
-[^copyright]: Licenced under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt content, so long as it is for personal, non-commercial use only. Distributions must link to, and credit, original. Adaptations must use same licence.
-[^group]: The price for a group lesson is decided at the time of booking and is independent of how many students actually attend. No partial refunds will be given for individual absences. For more information, please see [[tos#group-lessons|Terms of Service § Group Lessons]].
-[^credit]: Calculated as 5% of the price of the block. Largest credit during Early Bird is 5% of £513 = £25.65. Largest credit after Early Bird discount finishes is 5% of £684 = £34.20.
+[^welcome]: Limited to **one use per new student** and valid for bookings made within **14 days** of completing a trial lesson. Cannot be combined with referral or group discounts.
+[^prices]: Prices are based in **GBP (£)**. Payments made in other currencies are converted at the prevailing exchange rate at checkout or invoicing.
+[^block]: Purchasing a 20-hour Standard block saves £4/hr (12.5%) compared to single-lesson bookings (£32/hr → £28/hr).
+[^group]: Group rates apply to Standard lessons when 2 to 6 students book together. The price is fixed at the time of booking regardless of individual attendance; no partial refunds are given for individual absences. See [[tos#group-lessons|Terms of Service § Group Lessons]].
+[^credit]: Calculated as 5% of the block price paid. For example, a 10-hour Standard block at £280 earns a £14 credit towards your next block.
