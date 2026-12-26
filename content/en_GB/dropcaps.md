@@ -19,7 +19,7 @@ The surviving dropcaps in this collection have been identified and digitally res
 1. *[Antonio Stradivari, His Life and Work (1644–1737)](https://archive.org/details/cu31924022328896)* (W. E., Arthur F. & Alfred E. Hill)<br>— Published in 1902 by W. E. Hill & Sons; printed by HW&V at Aylesbury.
 
 ## Decorations
-Each letter block is interwoven with a different flower or plant. It is assumed each initial's decorative flower has a name which starts with the letter of the initial itself.[^outliers] I have tried to identify each flower to the best of my ability.[^naming]
+Each letter block is interwoven with a different flower or plant. It is assumed each initial's decorative flower has a name that starts with the letter of the initial itself; entries that so far do not follow this rule are marked in red.[^naming]
 
 <div style="display: flex; gap: 1fr; align-items: flex-start;">
 <div style="flex: 1;">
@@ -150,8 +150,7 @@ Restoration technique inspired by [Century Library](https://centurylibrary.com/)
 
 [^apprentice]: It is believed that the letters **OCG** in the centers of the blossoms of the **D** initial is the monogram of the apprentice who carved the original woodblock designs, although this has not been corroborated. So far, no-one by the initials OCG has been identified as having worked with, or for, Hazell, Watson & Viney, Edward Fould or Armitage & Ibbetson.
 [^specimen]: The primary master proof sheet for this set is believed to be preserved in this item. This would, at a minimum, allow us to see how many letters were created.
-[^naming]: I am not a botanist and have likely misidentified some of the flowers. If you think I've made a mistake, please let me know!
-[^outliers]: Entries that do not follow this rule are marked in red.
+[^naming]: Despite my best efforts, I have likely misidentified some of the flowers. If you think I've made a mistake, please [[contact|let me know]].
 [^messers]: The book *'Chronicles and Stories of Old Bingley'* states in its opening colophon that, "[a]ll the blocks have been engraved by Messrs. Armitage and Ibbetson, of Bradford [...]", although I have been unable to find any evidence of this.
 
 <!--
