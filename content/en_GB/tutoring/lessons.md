@@ -153,7 +153,7 @@ With an extensive background as a university professor and senior academic resea
 >
 <!-- > Have any questions about your Business French lessons? Feel free to [send Chantal an email](mailto:tutoring@reiwa.ca). -->
 
-[^consultation]: The individual Business French initial consultation fee is credited in full towards a 5-hour or 10-hour Business French lesson block booked and paid within 14 days of the consultation. One credit applies per student per block. Credit is non-transferable and non-refundable (except where required by law), has no cash value and cannot be combined with referral, group or other promotional discounts.
+[^consultation]: The individual Business French initial consultation fee is credited in full towards a Business French lesson block booked and paid within 14 days of the consultation. One credit applies per student per block. Credit is non-transferable and non-refundable (except where required by law), has no cash value and cannot be combined with referral, group or other promotional discounts.
 
 ## Payment
 To ensure transfers are quick and easy, several payment methods are available.\
@@ -176,19 +176,19 @@ Payment can be made in any currency.[^prices]\
 > If you'd like to book a block of lessons but prefer a different payment schedule, please [get in touch](mailto:tutoring@reiwa.ca) and we can find an arrangement that works for you.
 
 ## Referral
-Learning a language is always better together. If you enjoy our sessions, consider introducing a friend, family member or colleague. Gift a friend **£25**, and get **£25** back!
+Learning a language is always better together. If you enjoy our sessions, consider introducing a friend, family member or colleague. Gift a friend up to **£25**, and get up to **£25** back!
 
 > [!tip] How it works...
 >
 > Ask your friend to mention your name, email address or student number when booking a free trial lesson or inquiring about a block of lessons.
 >
-> Your friend will receive a **£25 discount**[^referral-discount] automatically applied to their initial block invoice. Once they get started, you will receive a **£25 credit**, or an equally valued reward of your choosing[^referral-rewards], added automatically to your account[^referral-credit].
+> Your friend will receive a **5% discount**[^referral-discount] (up to £25) automatically applied to their initial block invoice. Once they get started, you will receive a **5% credit** (up to £25), or an equally valued reward of your choosing[^referral-rewards], added automatically to your account[^referral-credit] and redeemable on your next block purchase.
 >
 > There is no limit to how many people you can refer!
 
-[^referral-discount]: Applicable only to lesson block purchases. Referral discounts cannot be combined with the First-Time Student discount or group discounts. If a referred friend uses the First-Time Student discount on their first purchase, the £25 referral discount will be saved on their account and automatically applied toward their next block purchase.
-[^referral-credit]: Referral rewards will be issued to your account once (a) your referred friend completes at least one lesson of their purchased block; and (b) more than 14 days have passed since their purchase. If the referred friend requests a refund or chargeback within 14 days or does not complete at least one lesson, no reward will be issued. Referral credits are non-transferable, cannot be redeemed for cash and remain valid for 6 months from the date of issue.
-[^referral-rewards]: Choose from a credit towards future block purchases, a credit towards a future standard lesson, a gift card or another non-cash reward of equal value. Subject to availability.
+[^referral-discount]: Applicable only to lesson block purchases. The value of the referral discount is calculated at the time it is earned and cannot be combined with any other discount. Referral discounts may be saved on account and automatically applied toward the referred friend's next block purchase. Referral discounts are non-transferable, cannot be redeemed for cash and remain valid for 6 months from the date they are earned.
+[^referral-credit]: Referral rewards will be issued to your account once (a) more than 14 days have passed since their purchase; and (b) your referred friend completes at least four lessons of their purchased block. If the referred friend requests a refund or initiates a chargeback within 14 days or does not complete four lessons, no reward will be issued. Referral credits are non-transferable, cannot be redeemed for cash and remain valid for 6 months from the date of issue.
+[^referral-rewards]: Choose from a credit towards future block purchases, a gift card or another non-cash reward of equal value. Subject to availability.
 
 ***
 <span style="opacity:75%">Please make sure you have read, understood and agreed to the required [[legal|legal agreements]] before booking a lesson.</span>
@@ -198,4 +198,3 @@ Learning a language is always better together. If you enjoy our sessions, consid
 [^prices]: Prices are based in **GBP (£)**. Payments made in other currencies are converted at the prevailing exchange rate at checkout or invoicing.
 [^block]: Purchasing a 20-hour Standard block saves £4/hr (12.5%) compared to single-lesson bookings (£32/hr → £28/hr).
 [^group]: Group rates apply to Standard lessons when 2 to 6 students book together. The price is fixed at the time of booking regardless of individual attendance; no partial refunds are given for individual absences. See [[tos#group-lessons|Terms of Service § Group Lessons]].
-[^credit]: Calculated as 5% of the block price paid. For example, a 10-hour Standard block at £280 earns a £14 credit towards your next block.
