@@ -2,6 +2,13 @@
 title: Armitage & Ibbetson dropcaps
 ---
 
+<!-- 
+people who have images of the floral dropcaps on Alamy
+- Classic Collection
+- Jeff Speaks
+- The Reading Room
+-->
+
 A collection of historical dropcaps and illuminated initials created by Armitage & Ibbetson and restored from scans of volumes printed by [*Hazell, Watson & Viney*](https://www.aylesburyremembered.com/Businesses/Industry/Hazells) and Edward Fould between 1898 and 1902.
 
 ## On information and belief

@@ -25,6 +25,13 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
         },
         firstDay: 1,
         events: [
+            // Security Cleared EXPO
+            // International Cyber Expo
+            // DTX (Digital Transformation EXPO) Europe
+            // CYBERUK
+            // Hacktoberfest
+            // Advent of Code
+
             // OCTOBER 2026
             {
                 title: 'Hacktoberfest (HF) 2026',
@@ -115,6 +122,12 @@ Use the calendar below to keep up-to-date with projects I'm currently working on
                 end: '2026-12-11',
                 color: '#b37d00'
             },
+            {
+                title: 'Winter Wonder Binds 2026',
+                start: '2026-12-01',
+                end: '2027-01-01',
+                color: '#2b8ecd'
+            }
             // JANUARY 2027
             {
                 title: 'Global Hack Week: Beginners Week',
