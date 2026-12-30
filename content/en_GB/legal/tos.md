@@ -74,7 +74,7 @@ Voluntary refunds will be issued in full, minus the following amounts:
 You will be notified in writing if any amount has been withheld from your refund, along with an explanation of the amounts withheld and why.
 
 ### Block Expiry
-To encourage consistent progress, unused block hours expire **12 months** from the date of purchase%%or the date of the last completed lesson, whichever is later%%. Extensions must be requested and are not guaranteed. Reminders will be sent before expiry.
+To encourage consistent progress, unused block hours expire **6 months** from the date of purchase%%or the date of the last completed lesson, whichever is later%%. Extensions must be requested and are not guaranteed. Reminders will be sent before expiry.
 
 ## Conduct & Termination
 ### Mutual Respect
@@ -91,6 +91,8 @@ In the event of a severe Code of Conduct violation where the Tutor has deemed it
   1. the Student will be provided with a [[tos#voluntary|voluntary refund]], minus a flat administrative termination fee of £24 in cases where significant time or energy is required to handle the termination
   1. the Student will be permanently barred from booking further lessons with any tutor via this website, its affiliates or subsidiaries.
 
+Notice of termination and the reason(s) for it will be sent to the Student by email or post. Where a refund is owed, we will provide an itemised breakdown of delivered lessons, any applicable adjustments and any non-recoverable payment-processing fees deducted.
+
 ## Intellectual Property
 All resources, worksheets and recordings provided by the Tutor are for the Student's personal educational use only and may not be copied, redistributed, uploaded to public platforms or sold.
 
@@ -100,5 +102,4 @@ The Tutor promises not to cancel a lesson without good reason if it is at all av
 ### Governing Law
 These Terms are governed by the laws of Scotland. We will attempt to resolve any disputes informally and in good faith before seeking external mediation.
 
-[^fees]: **Payment processing fees are paid entirely by us. We do not, and never will, pass these fees on to you.** However, we reserve the right to deduct a pro-rata amount of such fees from voluntary refunds where we are unable to recover them from our payment processor in the course of your refund. Fees start at <nobr>1.5–2.8%</nobr> for payments in GBP and rise to <nobr>2.50–5.15%</nobr> for non-GBP payments. The exact amount depends on the amount of the refund, payment method, currency and location from where the payment was made. In exceptional circumstances, international credit card fees may reach up to 6.5%.<br><br>For voluntary refunds of standard lessons, the minimum fee payable is £0.47 and the maximum fee payable is £35.43. For international credit cards, the minimum fee is £1.17 and the maximum fee is £44.46. %%For business lessons, ...%%<br><br>We will prorate this amount according to the number of lessons completed. For example, if you completed 70% of your lessons, we will reduce the payment processing fees by 70%.
-<!-- [^legal]: Does not apply to students in the UK and the EU. -->
+[^fees]: **Payment processing fees are paid entirely by us. We do not, and never will, pass these fees on to you.** However, where permitted by law, we may deduct a pro-rata amount of such fees from voluntary refunds where we are unable to recover them from our payment processor in the course of your refund. Fees start at <nobr>1.5%</nobr> for payments in GBP, up to <nobr>5.15%</nobr> for non-GBP payments. In exceptional circumstances, international credit card fees may reach up to 6.5%. The exact amount depends on the amount of the refund, payment method, currency and location from where the payment was made.<br><br>We will prorate this amount according to the number of lessons completed. For example, if you completed 70% of your lessons, we will reduce the payment processing fees by 70%.
