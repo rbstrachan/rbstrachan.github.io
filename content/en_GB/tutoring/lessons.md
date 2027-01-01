@@ -136,7 +136,7 @@ With an extensive background as a university professor and senior academic resea
 > A native French speaker who has lived in France, Canada and Japan; Chantal holds a PhD in Social Communication and specialises in corporate Francophone etiquette and executive communication.
 >
 > With a background as a university professor and senior researcher at [...], Chantal's tutoring provides business students with deep international academic knowledge and years of professional experience acquired across multiple continents and cultures. -->
-> [!success] Get PhD-level executive Business French coaching
+> [!success] Get bespoke PhD-level Business French coaching
 > Have any questions about your Business French training or corporate packages?\
 > Feel free to [send us an email](mailto:tutoring@reiwa.ca).
 > |  | Individual | Corporate |
